@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Big Plaid Wolf</title>
+<meta name="description" content="Big Plaid Wolf LLC is a one-person game studio in Sparta, Michigan, and the maker of Popscotch.">
+<link rel="canonical" href="https://www.bigplaidwolf.com/">
+<meta property="og:title" content="Big Plaid Wolf">
+<meta property="og:description" content="Playful games and coloring books from a one-person studio in Sparta, Michigan.">
+<meta property="og:url" content="https://www.bigplaidwolf.com/">
+<meta property="og:image" content="https://www.bigplaidwolf.com/img/share.png">
+<meta name="theme-color" content="#c0211f">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--red:#c0211f;--coal:#26292b;--cream:#f4edd6;--sky:#8fd0f5;--white:#fffdf6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--cream);color:var(--coal);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,52px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:23px}
+p{margin:14px 0 0;max-width:60ch}img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--coal);outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:10px;background:var(--red);color:#fff;font-weight:800;text-decoration:none}
+.btn:hover{background:#9d1816}
+.btn.dark{background:var(--coal)}.btn.dark:hover{background:#000}
+.row{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:26px}
+.row a:not(.btn){font-weight:800;padding:10px 0}
+.plaid{background-color:var(--red);background-image:repeating-linear-gradient(0deg,#1a1c1db8 0 44px,transparent 44px 88px),repeating-linear-gradient(90deg,#1a1c1db8 0 44px,transparent 44px 88px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:min(720px,92vh)}
+.say{display:flex;flex-direction:column;padding:22px 5vw 48px max(5vw,calc((100vw - 1180px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;font-weight:800}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.say>div{margin:auto 0;padding-top:28px}
+.den{display:grid;place-items:center;padding:36px}
+.den svg{width:min(100%,520px);height:auto;filter:drop-shadow(0 14px 0 #0005)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.den{order:-1;padding:22px}.den svg{width:min(78vw,330px)}.say{padding:10px 18px 48px}nav{gap:0 18px}}
+</style>
+<header class="hero">
+  <div class="say">
+    <nav aria-label="Main"><a href="#popscotch">Popscotch</a><a href="#books">Books</a><a href="#help">Business help</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div>
+      <h1>Playful games and coloring books from one big plaid wolf</h1>
+      <p>Big Plaid Wolf is a one-person game studio in Sparta, Michigan. Our first game is Popscotch: checkers with playground superpowers.</p>
+      <div class="row"><a class="btn" href="#popscotch">Meet Popscotch</a><a href="https://www.etsy.com/shop/BigPlaidWolfDesigns" target="_blank" rel="noopener">Shop coloring books</a></div>
+    </div>
+  </div>
+  <div class="den plaid">
+    <svg viewBox="0 0 520 520" role="img" aria-label="Big Plaid Wolf badge: a grinning wolf in a red plaid shirt and flat cap, tipping his hat. Sparta, Michigan.">
+      <image href="img/wolf.webp" width="520" height="520"/>
+      <path id="arc" d="M52 260a208 208 0 0 0 416 0" fill="none"/>
+      <text font-family="Lilita One, Arial Black, sans-serif" font-size="33" fill="#f4edd6" letter-spacing="2" dy="12"><textPath href="#arc" startOffset="50%" text-anchor="middle">Sparta, Michigan</textPath></text>
+    </svg>
+  </div>
+</header>
+
+<style>
+#popscotch{background:var(--sky)}
+#popscotch .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.phone{width:min(100%,310px);margin:auto;border:9px solid var(--coal);border-radius:34px;overflow:hidden;box-shadow:0 14px 0 #26292b33}
+.logo{width:min(100%,560px);margin-bottom:22px}
+.crew{display:flex;gap:10px;margin-top:26px}.crew img{width:clamp(58px,8vw,92px)}
+@media(max-width:760px){#popscotch .in{grid-template-columns:minmax(0,1fr)}.phone{width:min(72vw,270px)}}
+</style>
+<section class="band" id="popscotch">
+  <div class="in">
+    <div>
+      <h2><img class="logo" src="img/popscotch.webp" width="1100" height="354" alt="Popscotch: Hop, pop, don't stop!"></h2>
+      <p>Hop your red checkers over the blocks, chain your jumps and call in the crew. They're playground kids playing pretend: a cardboard-box knight, a pool-noodle ninja and plenty more, each with a silly superpower.</p>
+      <p>More blocks keep coming, so don't stop.</p>
+      <div class="crew"><img src="img/knight.webp" alt="Knight" width="256" height="256"><img src="img/ninja.webp" alt="Ninja" width="256" height="256"><img src="img/popper.webp" alt="Popper" width="256" height="256"><img src="img/tugger.webp" alt="Tugger" width="256" height="256"></div>
+      <p><b>In testing now, coming soon to Google Play.</b> An iPhone version is planned after that.</p>
+      <div class="row"><a class="btn dark" href="https://playpopscotch.com/" target="_blank" rel="noopener">Visit playpopscotch.com</a></div>
+    </div>
+    <img class="phone" src="img/board.webp" width="540" height="960" alt="A Popscotch game: red checkers and crew members at the bottom of a chalk checkerboard, blocks coming down from the top">
+  </div>
+</section>
+
+<style>
+.covers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.4vw,30px);margin:36px 0 0;padding:0;list-style:none}
+.covers img{border-radius:6px;box-shadow:0 8px 0 #26292b26}
+.covers h3{margin-top:18px}
+@media(max-width:760px){.covers{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.covers h3{font-size:19px}}
+</style>
+<section class="band" id="books" style="background:var(--white)">
+  <div class="in">
+    <h2>Color the worlds of Popscotch</h2>
+    <p>Printable coloring books for kids and grown-ups, made from the game's themed worlds. Buy one or get the bundle, then print at home in US Letter or A4.</p>
+    <ul class="covers">
+      <li><img src="img/book-playground.webp" width="600" height="784" alt="Playground coloring book cover"><h3>Playground</h3></li>
+      <li><img src="img/book-winter.webp" width="600" height="784" alt="Winter Wonderland coloring book cover"><h3>Winter Wonderland</h3></li>
+      <li><img src="img/book-spooky.webp" width="600" height="784" alt="Spooky Night coloring book cover"><h3>Spooky Night</h3></li>
+      <li><img src="img/book-knits.webp" width="600" height="784" alt="Cozy Knits coloring book cover"><h3>Cozy Knits</h3></li>
+    </ul>
+    <div class="row"><a class="btn" href="https://www.etsy.com/shop/BigPlaidWolfDesigns" target="_blank" rel="noopener">Shop on Etsy</a><a href="https://playpopscotch.com/#free" target="_blank" rel="noopener">Print a free page</a></div>
+  </div>
+</section>
+
+<style>
+#help{background:var(--coal);color:var(--cream)}
+#help .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px clamp(28px,6vw,80px)}
+#help ul{margin:0;padding:0;list-style:none}
+#help li{padding:18px 0;border-top:2px solid #f4edd633}#help li:first-child{border:0;padding-top:0}
+#help li p{margin-top:4px}
+@media(max-width:760px){#help .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="help">
+  <div class="in">
+    <div><h2>Tech help for small businesses</h2><p>Run a shop, a studio or a one-person outfit? The wolf also helps small businesses get online and keep their tech working.</p><div class="row"><a class="btn" href="mailto:support@bigplaidwolf.com?subject=Help%20with%20my%20business">Tell us what you need</a></div></div>
+    <ul>
+      <li><h3>Websites</h3><p>A site that says what you do, with your own domain name.</p></li>
+      <li><h3>Email and accounts</h3><p>Business email at your domain, set up in accounts that you own.</p></li>
+      <li><h3>Everyday tech support</h3><p>Plain answers and hands-on help, including putting AI tools to work.</p></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,6vw,80px);align-items:center}
+@media(max-width:760px){#about .in{grid-template-columns:minmax(0,1fr)}#about img{width:min(70vw,280px);margin:auto}}
+</style>
+<section class="band" id="about">
+  <div class="in">
+    <img src="img/wolf-games.webp" width="480" height="480" alt="The Big Plaid Wolf badge with a board game and a pile of dice">
+    <div>
+      <h2>Hi, I'm Matt</h2>
+      <p>I design games in Sparta, Michigan, and Big Plaid Wolf is my one-person studio. I also create and run live-action roleplaying events, so I've spent a lot of time helping people play pretend.</p>
+      <p>I use AI tools for art, music and code. The rules, the characters and their powers are mine, and I check what goes out the door. For every Popscotch shirt and hoodie sold, $1 goes to nonprofits that support working artists and bring art into schools.</p>
+      <div class="row"><a href="https://playpopscotch.com/ai/" target="_blank" rel="noopener">Read my thoughts on AI and giving back</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer.plaid{padding:clamp(36px,6vw,72px) max(5vw,18px)}
+.card{max-width:1180px;margin:auto;background:var(--cream);border-radius:14px;padding:clamp(24px,4vw,52px)}
+.mail{font:clamp(21px,3.6vw,38px)/1.2 "Lilita One",sans-serif;color:var(--red);display:inline-block;margin-top:18px;overflow-wrap:anywhere}
+.fine{font-size:14.5px;margin-top:30px;padding-top:20px;border-top:2px solid #26292b26;max-width:none}
+</style>
+<footer class="plaid" id="contact">
+  <div class="card">
+    <h2>Say hello</h2>
+    <p>Questions about a game, a book or your business? Send an email.</p>
+    <a class="mail" href="mailto:support@bigplaidwolf.com">support@bigplaidwolf.com</a>
+    <p class="fine">© 2026 Big Plaid Wolf LLC, Sparta, Michigan. <a href="https://playpopscotch.com/privacy/" target="_blank" rel="noopener">Popscotch privacy policy</a><br>Popscotch™ and “Hop, pop, don't stop!”™ are trademarks of Big Plaid Wolf. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>
